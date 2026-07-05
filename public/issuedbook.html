@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Issued Books</title>
+    <link rel="stylesheet" href="book.css">
+</head>
+<body>
+
+<h1>📚 Issued Books Portal</h1>
+
+<form id="issueForm">
+
+    <label>Student</label><br>
+
+    <select id="student" required>
+        <option value="">Select Student</option>
+    </select>
+
+    <br><br>
+
+    <label>Book</label><br>
+
+    <select id="book" required>
+        <option value="">Select Book</option>
+    </select>
+
+    <br><br>
+
+    <button type="submit">
+        📚 Issue Book
+    </button>
+
+</form>
+
+<br><br>
+
+<h2>📖 All Issued Books</h2>
+
+<table border="1" cellpadding="10" cellspacing="0" style="width:100%; margin-top:20px;">
+   <thead>
+    <tr style="background-color: cyan; color: white;">
+        <th>Student Name</th>
+        <th>Student ID</th>
+        <th>Book Title</th>
+        <th>ISBN</th>
+        <th>Issue Date</th>
+        <th>Return Date</th>
+        <th>Status</th>
+        <th>Action</th>
+    </tr>
+</thead>
+    <tbody id="issuedBooksTable">
+        <tr>
+            <td colspan="7" style="text-align: center;">Loading...</td>
+        </tr>
+    </tbody>
+</table>
+
+<script src="issued.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+# Node / npm
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Runtime data
+pids/
+pidfile*
+
+# Build / dist
+dist/
+build/
+coverage/
+
+# Local env files
+.env
+.env.*
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
+*.swo
+*~
+
+# Optional: local uploads (adjust if your project uses it)
+uploads/
+public/uploads/
+

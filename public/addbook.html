@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Books Management</title>
+
+<link rel="stylesheet" href="book.css">
+
+</head>
+<body>
+
+<div class="container">
+
+<h1>📚 Books Management</h1>
+
+<form id="bookForm">
+
+<input type="text" id="title" placeholder="Book Title" required>
+
+<input type="text" id="author" placeholder="Author" required>
+
+<input type="text" id="category" placeholder="Category" required>
+
+<input type="text" id="isbn" placeholder="ISBN" required>
+
+<input type="number" id="quantity" placeholder="Quantity" required>
+
+<button type="submit">Add Book</button>
+
+
+</form>
+
+<p id="formStatus"></p>
+
+<hr>
+
+<input type="text" placeholder="🔍 Search Book">
+
+<table class="book-table">
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+<th>Book Title</th>
+<th>Author</th>
+<th>Category</th>
+<th>ISBN</th>
+<th>Quantity</th>
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="bookTableBody">
+
+</tbody>
+
+</table>
+
+</div>
+<a href="dashboard.html">-> Back to Dashboard</a>
+
+<script src="book.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard</title>
+<link rel="stylesheet" href="book.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <h1>🎓 Student Dashboard</h1>
+
+    <div class="user">
+
+        <span id="studentName">Welcome Student</span>
+
+        <a href="studentlogin.html" class="logout">Logout</a>
+
+    </div>
+
+</header>
+
+<div class="dashboard">
+
+    <div class="card">
+        <h2>📚 Available Books</h2>
+        <h1 id="availableBooks">0</h1>
+    </div>
+
+    <div class="card">
+        <h2>📖 My Issued Books</h2>
+        <h1 id="myIssuedBooks">0</h1>
+    </div>
+
+    <div class="card">
+        <h2>⏰ Overdue Books</h2>
+        <h1 id="myOverdueBooks">0</h1>
+    </div>
+
+    <div class="card">
+        <h2>💰 My Fine</h2>
+        <h1 id="myFine">Rs. 0</h1>
+    </div>
+
+</div>
+
+<br>
+
+<div class="container">
+
+<h2>📖 My Recently Issued Books</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>Book Title</th>
+
+<th>Issue Date</th>
+
+<th>Return Date</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody id="issuedTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+<br>
+
+<div class="container">
+
+<h2>⚡ Quick Actions</h2>
+
+<div class="buttonstudent">
+
+    <a href="availablebooks.html">📚 View Books</a>
+    <a href="myissuebook.html">📖 My Issued Books</a>
+
+    <a href="studentprofile.html">👤 My Profile</a>
+    <a href="changepassword.html">🔒 Change Password</a>
+
+    <a href="myoverduebook.html">⏰ Overdue Books</a>
+
+    <a href="studentlogin.html">🚪 Logout</a>
+
+</div>
+
+</div>
+
+<script src="studentdashboard.js"></script>
+
+</body>
+</html>

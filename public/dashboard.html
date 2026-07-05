@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="STYLE.css" />
+</head>
+<div class="main">
+
+  <body>
+    <div class="dashboard-shell">
+      <nav class="dashboard-nav">
+        <div class="logo">
+          <i class="fa-solid fa-user-shield"></i>
+          <h2>Admin Dashboard</h2>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="#"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li><a href="#"><i class="fa-solid fa-user"></i> Admin</a></li>
+          <li><a href="#"><i class="fa-solid fa-bell"></i> Notifications</a></li>
+          <li><a href="#"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+        </ul>
+
+        <div class="search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input id="adminSearch" type="text" placeholder="Search..." />
+        </div>
+      </nav>
+
+      <aside class="sidebar" aria-label="Admin Sidebar">
+        <div class="sidebar-title">
+          <h4>Admin Panel <i class="fa-solid fa-bars"></i></h4>
+        </div>
+
+        <div class="sidebar-links">
+          <h4><i class="fa-solid fa-book"></i> Books</h4>
+          <h4><i class="fa-solid fa-book-open-reader"></i> Issued Books</h4>
+          <h4><i class="fa-solid fa-users"></i> Students</h4>
+          <h4><i class="fa-solid fa-user-shield"></i> Admin</h4>
+          <h4><i class="fa-solid fa-user-plus"></i> Add Student</h4>
+          <h4><i class="fa-solid fa-plus"></i> Add Book</h4>
+          <h4><i class="fa-solid fa-file-lines"></i> Reports</h4>
+          <h4><i class="fa-solid fa-gear"></i> Settings</h4>
+          <h4><i class="fa-solid fa-right-from-bracket"></i> Logout</h4>
+        </div>
+      </aside>
+
+      <main class="dashboard-main">
+        <section class="dashboard-header">
+          <h1><i class="fa-solid fa-gauge-high"></i> Overview</h1>
+          <p>Quick stats and management shortcuts.</p>
+        </section>
+
+        <section class="dashboard-grid">
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-book"></i></div>
+            <div class="stat-content">
+              <h3>Total Books</h3>
+              <p class="stat-value" data-stat="total-books">--</p>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-user-plus"></i></div>
+            <div class="stat-content">
+              <h3>Students</h3>
+              <p class="stat-value" data-stat="students">--</p>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-book-open-reader"></i></div>
+            <div class="stat-content">
+              <h3>Issued Books</h3>
+              <p class="stat-value" data-stat="issued">--</p>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-plus"></i></div>
+            <div class="stat-content">
+              <h3>Overdue Books</h3>
+              <p class="stat-value" data-stat="overdue">--</p>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-check"></i></div>
+            <div class="stat-content">
+              <h3>Returned Books</h3>
+              <p class="stat-value" data-stat="returned">--</p>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+            <div class="stat-content">
+              <h3>Total Fine</h3>
+              <p class="stat-value" data-stat="fine">--</p>
+            </div>
+          </div>
+        </section>
+
+
+        <section class="quick-actions">
+          <h2><i class="fa-solid fa-bolt"></i> Quick Actions</h2>
+          <div class="actions-row">
+            <a href="addbook.html" class="action-btn">
+              <i class="fa-solid fa-user-plus"></i>📚 Add Books
+            </a>
+             <a href="addbook.html" class="action-btn">
+              <i class="fa-solid fa-user-plus"></i>✏️ Update Books
+            </a>
+             <a href="addbook.html" class="action-btn">
+               <i class="fa-solid fa-user-plus"></i> 🗑️ Delete
+            </a>
+            
+            <a href="student.html" class="action-btn">
+               <i class="fa-solid fa-user-plus"></i>  👨‍🎓 Add Students
+            </a>
+               <a href="issuedbook.html" class="action-btn">
+               <i class="fa-solid fa-user-plus"></i>  📚 Issue Books
+            </a>
+                 <a href="overdue.html" class="action-btn">
+               <i class="fa-solid fa-user-plus"></i>   overdue Books
+            </a>
+                 <a href="reports.html" class="action-btn">
+               <i class="fa-solid fa-user-plus"></i>  📚 library Reports
+            </a>
+                <a href="library.html" class="action-btn">
+               <i class="fa-solid fa-user-plus"></i>Log out
+            </a>
+            <button type="button" class="action-btn"><i class="fa-solid fa-gear"></i> Settings</button>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script src="dashboard.js"></script>
+  </body>
+
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library - E-library Management System</title>
+  <link rel="stylesheet" href="STYLE.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+</head>
+
+<body>
+  <div class="main">
+    <header class="header">
+      <nav class="navbar">
+        <ul class="navlinks">
+          <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+          <li><a href="#about"><i class="fa-solid fa-user"></i> About</a></li>
+          <li><a href="#services"><i class="fa-solid fa-gear"></i> Services</a></li>
+          <li><a href="#contact"><i class="fa-solid fa-phone"></i> Contact</a></li>
+        </ul>
+
+        <div class="search-box" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" placeholder="Search books, authors..." id="librarySearch" />
+        </div>
+      </nav>
+
+      <div class="hero" id="home">
+        <div class="cont">
+          <h1>E-Library Management System</h1>
+          <p>
+            "A Library is not just a collection of books—it's a gateway to knowledge,
+            imagination and lifelong learning."
+          </p>
+        </div>
+      </div>
+
+      <section class="library-cards" aria-label="Choose your role">
+        <div class="card">
+          <img src="admin.png" alt="Admin" />
+          <h2>
+            <a href="login.html">
+              <i class="fa-solid fa-user-shield"></i> Admin
+            </a>
+          </h2>
+        </div>
+
+        <div class="card">
+          <img src="student.png" alt="Student" />
+          <h2>
+            <a href="studentlogin.html">
+              <i class="fa-solid fa-users"></i> Students
+            </a>
+          </h2>
+        </div>
+        <br>
+        <div class="card">
+         <img src="assistant.png" alt="assistant" />
+         <h2>
+          <a href="assistant.html">
+             🤖 Library  Assistant
+          </a>
+         </h2>
+        </div>
+       
+      </section>
+
+      <section class="info-section" id="about">
+        <h3><i class="fa-solid fa-book-open-reader"></i> About the Library</h3>
+        <p>
+          Manage books and students efficiently with a clean admin panel and a simple student experience.
+        </p>
+      </section>
+
+      <section class="info-section" id="services">
+        <h3><i class="fa-solid fa-list-check"></i> Services</h3>
+        <ul class="service-list">
+          <li><i class="fa-solid fa-check"></i> Browse library categories</li>
+          <li><i class="fa-solid fa-check"></i> Issue/return tracking</li>
+          <li><i class="fa-solid fa-check"></i> Admin reports & settings</li>
+        </ul>
+      </section>
+
+      <section class="info-section" id="contact">
+        <h3><i class="fa-solid fa-envelope"></i> Contact</h3>
+        <p>
+          Need help? Reach out to the library support team.
+        </p>
+      </section>
+    </header>
+  </div>
+</body>
+</html>
+

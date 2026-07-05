@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reports</title>
+<link rel="stylesheet" href="book.css">
+</head>
+
+<body>
+
+<h1>📊 Library Reports</h1>
+<h3>📚 Total Books
+👨‍🎓 Total Students
+📖 Issued Books
+⏰ Overdue Books
+✅ Returned Books</h3>
+<br>
+
+<div class="report-container">
+
+<div class="card">
+<h2>Total Books</h2>
+<h1 id="totalBooks">0</h1>
+</div>
+
+<div class="card">
+<h2>Total Students</h2>
+<h1 id="totalStudents">0</h1>
+</div>
+
+<div class="card">
+<h2>Issued Books</h2>
+<h1 id="issuedBooks">0</h1>
+</div>
+
+<div class="card">
+<h2>Overdue Books</h2>
+<h1 id="overdueBooks">0</h1>
+</div>
+
+</div>
+
+<section class="report-section">
+<h2>Recent Books</h2>
+<table class="report-table">
+<thead>
+<tr>
+<th>Title</th>
+<th>Author</th>
+<th>Category</th>
+<th>Quantity</th>
+</tr>
+</thead>
+<tbody id="booksTable"></tbody>
+</table>
+</section>
+
+<section class="report-section">
+<h2>Recent Students</h2>
+<table class="report-table">
+<thead>
+<tr>
+<th>Name</th>
+<th>Email</th>
+<th>Student ID</th>
+<th>Department</th>
+</tr>
+</thead>
+<tbody id="studentsTable"></tbody>
+</table>
+</section>
+
+<section class="report-section">
+<h2>Recent Issued Books</h2>
+<table class="report-table">
+<thead>
+<tr>
+<th>Student</th>
+<th>Book</th>
+<th>ISBN</th>
+<th>Issue Date</th>
+<th>Return Date</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody id="issuedTable"></tbody>
+</table>
+</section>
+
+<section class="report-section">
+<h2>Overdue Books</h2>
+<table class="report-table">
+<thead>
+<tr>
+<th>Student</th>
+<th>Book</th>
+<th>ISBN</th>
+<th>Issue Date</th>
+<th>Return Date</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody id="overdueTable"></tbody>
+</table>
+</section>
+
+<script src="report.js"></script>
+
+</body>
+</html>
